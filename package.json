@@ -12,7 +12,7 @@
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "express": "^4.22.3",
     "jsonwebtoken": "^9.0.0",
     "postgres": "^3.3.3",
